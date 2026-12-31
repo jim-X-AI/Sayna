@@ -27,20 +27,20 @@ if __name__ == '__main__':
     print('------MULTIPLE_CHATS_FOUND------')
     print(clarification_manager.generate_question(clarification_request=ClarificationRequest
     (failure_reason=clarification_reason, parameters={'chats': ['John', 'John Morebise', 'John law']}, question=None)))
-    print('\n------MISSING_INTENT------')
-    print(clarification_manager.generate_question(clarification_request=ClarificationRequest
-    (failure_reason=ClarificationReason.MISSING_INTENT, parameters={'intent': None, "parameters":{'message': "I will be back", "chat":'John'}}, question=None)))
-    print('\n------MISSING_INTENT_INTERPRETATION------')
-    print(clarification_manager.interpret_response(clarification_request=ClarificationRequest
-    (failure_reason=ClarificationReason.MISSING_INTENT,
-     parameters={'intent': None, "parameters": {'message': "I will be back", "chat": 'John'}}, question="Do you want me to send “I will be back” to John?"), transcript='Yes'))
-    print('\n------MULTIPLE_CHATS_FOUND_INTERPRETATION------')
-    print(clarification_manager.interpret_response(clarification_request=ClarificationRequest
-    (failure_reason=ClarificationReason.MULTIPLE_CHATS_FOUND,
-     parameters={'intent': 'send_message', 'parameters': {'message': 'I will be back', 'chat': ['John', 'John Morebise', 'John law']}}, question='Which of these chats are you referring to ? \n 1. John\n2. John Morebise\n3. John law'), transcript='The second one'))
-    print('\n------MULTIPLE_CHATS_FOUND------')
-    print(clarification_manager.generate_question(clarification_request=ClarificationRequest
-    (failure_reason=clarification_reason, parameters={'chats': []}, question=None)))
+    # print('\n------MISSING_INTENT------')
+    # print(clarification_manager.generate_question(clarification_request=ClarificationRequest
+    # (failure_reason=ClarificationReason.MISSING_INTENT, parameters={'intent': None, "parameters":{'message': "I will be back", "chat":'John'}}, question=None)))
+    # print('\n------MISSING_INTENT_INTERPRETATION------')
+    # print(clarification_manager.interpret_response(clarification_request=ClarificationRequest
+    # (failure_reason=ClarificationReason.MISSING_INTENT,
+    #  parameters={'intent': None, "parameters": {'message': "I will be back", "chat": 'John'}}, question="Do you want me to send “I will be back” to John?"), transcript='Yes'))
+    # print('\n------MULTIPLE_CHATS_FOUND_INTERPRETATION------')
+    # print(clarification_manager.interpret_response(clarification_request=ClarificationRequest
+    # (failure_reason=ClarificationReason.MULTIPLE_CHATS_FOUND,
+    #  parameters={'intent': 'send_message', 'parameters': {'message': 'I will be back', 'chat': ['John', 'John Morebise', 'John law']}}, question='Which of these chats are you referring to ? \n 1. John\n2. John Morebise\n3. John law'), transcript='The second one'))
+    # print('\n------MULTIPLE_CHATS_FOUND------')
+    # print(clarification_manager.generate_question(clarification_request=ClarificationRequest
+    # (failure_reason=clarification_reason, parameters={'chats': []}, question=None)))
 
 
 
